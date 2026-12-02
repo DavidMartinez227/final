@@ -1,0 +1,10 @@
+Ordenamiento Predios - Java Swing, arquitectura MVC
+
+Requisito: JDK 8 o superior (javac y java en el PATH).
+Ejecutar: doble clic en ejecutar.bat (Windows) o ./ejecutar.sh (Linux/Mac).
+En IDE (NetBeans/IntelliJ/Eclipse): importar la carpeta src y ejecutar Main.
+predios.csv debe estar en la carpeta desde donde se ejecuta (si no, pide el archivo).
+
+modelo/       Predio, Columna, LectorPredios, Ordenador (Merge Sort), BuscadorBinario, ModeloPredios, Rango
+vista/        VistaPredios, PrediosTableModel
+controlador/  ControladorPredios
